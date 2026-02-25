@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ClashBases CMS</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script defer src="admin.js"></script>
+</head>
+<body class="cms-body">
+
+<div class="cms-sidebar">
+    <h2>👑 ClashBases</h2>
+    <ul>
+        <li class="active">Базы</li>
+        <li>Статистика</li>
+    </ul>
+</div>
+
+<div class="cms-main">
+
+    <div class="cms-header">
+        <h1>Панель управления</h1>
+    </div>
+
+    <div class="cms-content">
+
+        <div class="cms-table-section">
+            <h2>Все базы</h2>
+
+            <table class="cms-table">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Картинка</th>
+                        <th>TH</th>
+                        <th>Тип</th>
+                        <th>Скачивания</th>
+                        <th>Удалить</th>
+                    </tr>
+                </thead>
+                <tbody id="cmsTableBody"></tbody>
+            </table>
+        </div>
+
+        <div class="cms-chart-section">
+            <h2>📊 График скачиваний</h2>
+            <canvas id="downloadsChart"></canvas>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ClashBases</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="script.js"></script>
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">👑 ClashBases</div>
+    <nav>
+        <a href="admin.html" class="admin-btn">АДМИН</a>
+        <button class="upload-btn" id="openUpload">ЗАГРУЗИТЬ БАЗУ</button>
+    </nav>
+</header>
+
+<div class="top-banner">
+    Добавлены лучшие актуальные базы для Clash of Clans
+</div>
+
+<section class="filter-section">
+    <div class="quick-filter">
+        <span class="filter-title">РАТУША:</span>
+        <button class="filter-btn active" data-th="all">Все</button>
+
+        <div class="th-dropdown">
+            <button class="filter-btn dropdown-toggle" id="dropdownToggle">
+                Выбрать TH ▼
+            </button>
+            <div class="dropdown-menu" id="thDropdown"></div>
+        </div>
+        <div class="filter-group">
+    <span class="filter-title">ТИП:</span>
+
+    <button class="filter-btn type-btn active" data-type="all">Все</button>
+    <button class="filter-btn type-btn" data-type="Фарм">Фарм</button>
+    <button class="filter-btn type-btn" data-type="Война">Война</button>
+    <button class="filter-btn type-btn" data-type="CWL">CWL</button>
+</div>
+
+        <div class="results-count" id="resultsCount"></div>
+    </div>
+</section>
+
+<section class="bases-section">
+    <div id="basesContainer" class="bases-grid"></div>
+    <div id="pagination" class="pagination"></div>
+</section>
+
+<!-- MODAL -->
+<div class="modal" id="uploadModal">
+    <div class="modal-content">
+        <h3>Добавить базу</h3>
+
+        <select id="uploadTH">
+         <select id="uploadTH"></select>
+        </select>
+
+        <select id="uploadType">
+            <option value="Фарм">Фарм</option>
+            <option value="Война">Война</option>
+            <option value="CWL">CWL</option>
+        </select>
+
+        <input type="text" id="uploadLink" placeholder="Ссылка на базу">
+        <input type="file" id="uploadImage">
+
+        <button id="saveBase">СОХРАНИТЬ</button>
+        <button id="closeModal">ОТМЕНА</button>
+    </div>
+</div>
+
+</body>
+</html>
